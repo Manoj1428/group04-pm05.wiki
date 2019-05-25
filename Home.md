@@ -9,4 +9,4 @@ Says hello to my Wiki........!!
 
 [Gantt chart](https://github.com/Manoj1428/group04-pm05/blob/master/docs/gantt.png?raw=true)
 
-[Sprint scheduling](https://github.com/Manoj1428/group04-pm05/blob/master/docs/sprintscheduling) 
+[Sprint scheduling](https://github.com/Manoj1428/group04-pm05/blob/master/docs/sprint.md) 
