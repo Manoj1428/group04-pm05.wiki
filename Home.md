@@ -1,6 +1,5 @@
 Gantt Chart
-
-(![chart](‪C:\Users\S534885\Pictures\Screenshots\Screenshot (5).png)
+[‪C:\Users\S534885\Pictures\Screenshots\Screenshot (5).png](gantt chatt)
 
 [Project charter](https://github.com/Manoj1428/group04-pm05/blob/master/docs/charter.md)
 
