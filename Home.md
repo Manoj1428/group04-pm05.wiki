@@ -1,5 +1,5 @@
 Gantt Chart
-[‪C:\Users\S534885\Pictures\Screenshots\Screenshot (5).png](gantt chatt)
+[‪[Users\S534885\Pictures\Screenshots\Screenshot (5).png]]
 
 [Project charter](https://github.com/Manoj1428/group04-pm05/blob/master/docs/charter.md)
 
