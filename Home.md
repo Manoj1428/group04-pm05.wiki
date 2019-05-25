@@ -7,4 +7,4 @@
 
 [Cost and budget plan](https://github.com/Manoj1428/group04-pm05/blob/master/docs/cost_budgetEstimation.md)
 
-[Gantt chart](https://github.com/Manoj1428/group04-pm05/blob/master/docs/group4hawksfinalchart.pod)
+[Gantt chart](https://github.com/Manoj1428/group04-pm05/blob/master/docs/gantt.png?raw=true)
